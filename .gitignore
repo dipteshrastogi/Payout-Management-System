@@ -1,0 +1,4 @@
+node_modules/
+.pnpm-store/
+.agents/
+npm-debug.log*

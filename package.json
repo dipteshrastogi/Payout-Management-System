@@ -1,0 +1,21 @@
+{
+  "name": "user-payout-management-system",
+  "version": "1.0.0",
+  "description": "Low-level design and working JavaScript implementation for affiliate user payout management.",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node tests/payoutService.test.js"
+  },
+  "dependencies": {
+    "express": "^4.18.3"
+  },
+  "keywords": [
+    "payout",
+    "lld",
+    "affiliate-sales"
+  ],
+  "author": "",
+  "license": "MIT"
+}
