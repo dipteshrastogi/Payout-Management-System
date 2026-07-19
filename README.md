@@ -277,6 +277,7 @@ The test suite checks:
 - prevention of double recovery
 - separate shape of `AdvancePayout` and `Withdrawal`
 - combined payout summary response
+- separate advance payout and withdrawal summary response
 
 Run:
 
@@ -304,5 +305,6 @@ All payout service tests passed
 
 - I did not add customer/order tables because the assignment focuses on affiliate payout management, not full order management.
 - I used an in-memory database to keep the project easy to run and review.
+- I used pnpm because it is faster and more storage-efficient for dependency management.
 - In a production system, money should be stored in the smallest currency unit, like paise, instead of decimal values.
 - Authentication, real payment gateway integration, and real database setup are intentionally kept out of scope.
