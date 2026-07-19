@@ -162,5 +162,6 @@ The status update response includes `recoveryApplied`, `recoveryAmount`, and `re
 - I added repositories so the storage layer is not mixed with business logic.
 - I split advance payouts and withdrawals because advance payouts are linked to sales, while withdrawals are linked to wallet transfer attempts.
 - I used a ledger table because payout systems need a record of balance changes.
+- I used pnpm because it installs dependencies faster and keeps dependency storage more efficient than a normal npm install.
 - I kept money values rounded to two decimals. In a real finance system, I would store money in paise to avoid floating point issues.
 - I kept authentication and real payment gateway integration out of scope because the PDF focuses on payout design and logic.
